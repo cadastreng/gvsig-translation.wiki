@@ -90,19 +90,20 @@ hide |	скрыть
 ### I
 |  |  |
 |--- | --- |
-icon	иконка
-icon theme	тема иконок
-image	изображение
-import	импорт, импортировать
-Information by point	Информация в точке
-insert	добавить
-invalid	недействительный
-invalid data	неверные данные
+icon |	иконка
+icon theme |	тема иконок
+image |	изображение
+import |	импорт, импортировать
+Information by point |	Информация в точке
+insert |	добавить
+invalid |	недействительный
+invalid data |	неверные данные
 
 ***
 ### J
 | | |
 |--- | --- |
+join |	присоединение
 
 ***
 ### K
@@ -113,47 +114,74 @@ invalid data	неверные данные
 ### L
 | | |
 |--- | --- |
+label |	подпись
+layout |	макет
+layout template |	шаблон макета
+link |	связь
+logical |	логический
 
 ***
 ### M
 | | |
 |--- | --- |
+marker symbol |	точечный символ
+measurement |	измерение
+multiline |	мультилиния
+multipart |	составной
+multipart feature |	составной объект
+multipoint |	~~составная точка~~
+multipoint |	мультиточка
+multipolygon |	~~составной полигон~~
+multipolygon |	мультиполигон
 
 ***
 ### N
 | | |
 |--- | --- |
-
+no valid data |	неверные данные
 ***
 ### O
 | | |
 |--- | --- |
-
+overwrite |	перезаписать
 ***
 ### P
 | | |
 |--- | --- |
-
+package |	пакет
+package files |	файлы пакетов
+picture marker symbol |	растровый точечный символ
+plot |	график
+preferences |	настройки
+print dialog |	диалоговое окно печати
+progress |	ход
 ***
 ### Q
 | | |
 |--- | --- |
-
+query |	запрос
 ***
 ### R
 | | |
 |--- | --- |
-
+row |	строка
 ***
 ### S
 | | |
 |--- | --- |
-
+select |	выбор
+snapping |	прилипание
+snapping to |	прилипание к
+symbol |	символ
 ***
 ### T
 | | |
 |--- | --- |
-
+template |	шаблон
+TOC |	список слоев
+transformation | 	преобразование
+transformed layer |	слой с трансформацией
+transformed layer |	перепроецированный слой
 ***
 ### U
 | | |
@@ -168,7 +196,7 @@ invalid data	неверные данные
 ### W
 | | |
 |--- | --- |
-
+wizard |	помощник
 ***
 ### X
 | | |
