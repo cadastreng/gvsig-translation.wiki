@@ -154,6 +154,7 @@ package |	пакет
 package files |	файлы пакетов
 picture marker symbol |	растровый точечный символ
 plot |	график
+portable | портативный
 preferences |	настройки
 print dialog |	диалоговое окно печати
 progress |	ход
