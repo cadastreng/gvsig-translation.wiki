@@ -11,6 +11,7 @@
 active | применить |
 advanced | дополнительный |
 advanced properties | дополнительные свойства
+advanced options | дополнительные опции
 advanced installation | расширенная установка
 allow | разрешить
 alphanumeric | буквенно-цифровой
