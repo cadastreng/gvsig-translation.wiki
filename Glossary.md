@@ -173,6 +173,7 @@ row |	строка
 ### S
 | | |
 |--- | --- |
+script | сценарий
 select |	выбор
 snapping |	прилипание
 snapping to |	прилипание к
