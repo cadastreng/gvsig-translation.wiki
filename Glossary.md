@@ -98,7 +98,7 @@ image |	изображение
 import |	импорт, импортировать
 Information by point |	Информация в точке
 insert |	добавить
-invalid |	недействительный
+invalid |	неправильный, неверный
 invalid data |	неверные данные
 
 ***
