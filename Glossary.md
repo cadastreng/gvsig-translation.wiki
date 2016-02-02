@@ -36,6 +36,7 @@ click |	клик, кликнуть
 clipboard |	буфер обмена
 column |	столбец
 completed |	выполнен
+convex hull | выпуклая оболочка
 Continue anyway? |	Продолжить?
 current |	текущий
 
@@ -54,7 +55,8 @@ duplicate |	дубликат
 edit |	редактировать
 editing mode |	режим редактирования
 editing session |	сеанс редактирования
-explode	разделение | объектов (разрыв)
+envelope | внешние границы
+explode	| разделение объектов (разрыв)
 explode geometry |	геометрия
 Expressions are valid |	Выражения действительны
 
