@@ -33,6 +33,8 @@ bad format | неверный формат
 cache |	кэш
 can not *verb* |	невозможно *глагол*
 click |	клик, кликнуть
+clip | ~~обрезка~~
+clip | вырезание
 clipboard |	буфер обмена
 column |	столбец
 completed |	выполнен
