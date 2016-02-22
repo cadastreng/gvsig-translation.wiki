@@ -58,6 +58,7 @@ edit |	редактировать
 editing mode |	режим редактирования
 editing session |	сеанс редактирования
 envelope | внешние границы
+vertical exaggeration | увеличение вертикального масштаба
 explode	| разделение объектов (разрыв)
 explode geometry |	геометрия
 Expressions are valid |	Выражения действительны
